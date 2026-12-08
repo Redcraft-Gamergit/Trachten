@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ä<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -215,6 +215,57 @@
       <ul class="facts"><li>Spitzenhaube</li><li>Holzschuhe</li><li>Gestreifte Röcke</li></ul>
     </div>
   </section>
+  
+  
+  
+  
+    <!-- Werbeblock: erscheint und verschwindet nach 5 Sekunden -->
+  <aside class="promo" id="promo" role="complementary" aria-label="Werbung">
+    <a class="promo-btn" href="https://redcraft.me" target="_blank" rel="noopener noreferrer">
+      Jetzt entdecken bei redcraft.me &rarr;
+    </a>
+    <p class="promo-copy">&copy; 2026 redcraft.me. Alle Rechte vorbehalten.</p>
+  </aside>
+
+  <style>
+    .promo {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 1.5rem;
+      text-align: center;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #ff6a3d, #e8247c);
+      box-shadow: 0 12px 30px rgba(0,0,0,.25);
+      animation: promo-out 0s linear 5s forwards;
+    }
+    .promo-btn {
+      display: inline-block;
+      padding: 1rem 2.2rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      background: #111;
+      border-radius: 999px;
+      transition: transform .15s ease;
+    }
+    .promo-btn:hover { transform: scale(1.05); }
+    .promo-copy {
+      margin: .9rem 0 0;
+      font-size: .85rem;
+      color: rgba(255,255,255,.9);
+    }
+    @keyframes promo-out {
+      to { opacity: 0; visibility: hidden; height: 0; margin: 0; padding: 0; overflow: hidden; }
+    }
+  </style>
+
+  <script>
+    setTimeout(function () {
+      var p = document.getElementById('promo');
+      if (p) p.remove();
+    }, 5000);
+  </script>
 
   <!-- 2 Rumänien -->
   <section class="country" id="rumaenien" style="--c:#d6a100; --ratio: 2228 / 1553">
